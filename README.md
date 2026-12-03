@@ -1,5 +1,11 @@
 # Rally
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-rally — Party games for everyone in the room." width="100%">
+</p>
+<!-- visual:end -->
+
 Party games for everyone in the room — phones as controllers, one screen as the board. **No accounts, no
 internet.**
 
